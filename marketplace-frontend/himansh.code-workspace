@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../marketplace-backend"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "marketplace-frontend"
+	}
+}
