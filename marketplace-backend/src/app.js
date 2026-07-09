@@ -41,6 +41,11 @@ app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerDocs));
 app.get('/health', (req, res) => {
   res.status(200).json({ status: 'UP', timestamp: new Date() });
 });
+app.get("/", (req, res) => {
+  res.status(200).json({
+    message: "Marketplace Backend is Live 🚀"
+  });
+});
 
 // API Routes
 app.use('/api', routes);
